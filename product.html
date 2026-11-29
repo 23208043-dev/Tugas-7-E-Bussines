@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jelajahi koleksi reed diffuser, room spray, dan wax melt dari NÉVORA.">
+  <title>Produk | NÉVORA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">NÉVORA</a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="product.html" aria-current="page">Produk</a>
+      <a href="cart.html">Keranjang <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+  <main class="page-container">
+    <section class="page-heading">
+      <p class="eyebrow">NÉVORA COLLECTION</p>
+      <h1>Temukan Aroma Favoritmu</h1>
+      <p>Pilih produk pewangi ruangan yang sesuai dengan suasana yang ingin Anda ciptakan.</p>
+    </section>
+    <section class="catalog">
+      <div class="catalog-toolbar">
+        <label for="category-filter">Kategori produk</label>
+        <select id="category-filter" name="category">
+          <option value="all">Semua kategori</option>
+          <option value="Reed Diffuser">Reed Diffuser</option>
+          <option value="Room Spray">Room Spray</option>
+          <option value="Wax Melt">Wax Melt</option>
+        </select>
+      </div>
+      <div id="product-list" class="product-list"><!-- Diisi oleh JavaScript --></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 NÉVORA. All Rights Reserved.</p>
+    <p>Home Fragrance for Your Comfort Space.</p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

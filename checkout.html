@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lengkapi data pemesanan produk NÉVORA.">
+  <title>Checkout | NÉVORA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">NÉVORA</a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="product.html">Produk</a>
+      <a href="cart.html">Keranjang <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+  <main class="page-container">
+    <section class="page-heading">
+      <p class="eyebrow">ALMOST YOURS</p>
+      <h1>Checkout</h1>
+      <p>Lengkapi informasi berikut untuk melanjutkan pemesanan.</p>
+    </section>
+    <section class="checkout-layout">
+      <form id="checkout-form" class="checkout-form" novalidate>
+        <fieldset>
+          <legend>Informasi Pelanggan</legend>
+          <label for="customer-name">Nama lengkap</label>
+          <input type="text" id="customer-name" name="customer_name" autocomplete="name" required>
+          <label for="customer-email">Email</label>
+          <input type="email" id="customer-email" name="customer_email" autocomplete="email" required>
+          <label for="customer-phone">Nomor telepon</label>
+          <input type="tel" id="customer-phone" name="customer_phone" autocomplete="tel" required>
+          <label for="customer-address">Alamat pengiriman</label>
+          <textarea id="customer-address" name="customer_address" rows="4" autocomplete="street-address" required></textarea>
+        </fieldset>
+        <fieldset>
+          <legend>Metode Pembayaran</legend>
+          <label for="payment-method">Pilih metode pembayaran</label>
+          <select id="payment-method" name="payment_method" required>
+            <option value="">Pilih metode pembayaran</option>
+            <option value="Transfer Bank">Transfer Bank</option>
+            <option value="E-Wallet">E-Wallet</option>
+            <option value="COD">Cash on Delivery (COD)</option>
+          </select>
+        </fieldset>
+        <button class="btn" type="submit">Buat Pesanan</button>
+        <p id="checkout-message" role="status" aria-live="polite"></p>
+      </form>
+      <aside class="checkout-summary">
+        <h2>Ringkasan Pesanan</h2>
+        <div id="checkout-items"><!-- Ringkasan ditampilkan oleh JavaScript --></div>
+        <p class="cart-total">Total <strong id="checkout-total">Rp0</strong></p>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 NÉVORA. All Rights Reserved.</p>
+    <p>Home Fragrance for Your Comfort Space.</p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

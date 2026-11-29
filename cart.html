@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Periksa produk pilihan Anda di keranjang belanja NÉVORA.">
+  <title>Keranjang | NÉVORA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">NÉVORA</a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="product.html">Produk</a>
+      <a href="cart.html" aria-current="page">Keranjang <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+  <main class="page-container">
+    <section class="page-heading">
+      <p class="eyebrow">YOUR SHOPPING BAG</p>
+      <h1>Keranjang Belanja</h1>
+      <p>Periksa kembali produk yang ingin Anda pesan sebelum melanjutkan.</p>
+    </section>
+    <section class="cart-section">
+      <div id="cart-items"><!-- Item keranjang ditampilkan oleh JavaScript --></div>
+      <aside class="cart-summary">
+        <h2>Ringkasan Pesanan</h2>
+        <p>Subtotal <strong id="cart-subtotal">Rp0</strong></p>
+        <p class="cart-total">Total <strong id="cart-total">Rp0</strong></p>
+        <a class="btn" id="checkout-button" href="checkout.html">Lanjut ke Checkout</a>
+        <a class="text-link" href="product.html">Kembali memilih produk</a>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 NÉVORA. All Rights Reserved.</p>
+    <p>Home Fragrance for Your Comfort Space.</p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
